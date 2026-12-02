@@ -63,7 +63,7 @@ Dicas:
 
 ## Logo
 
-A logo fica em `assets/img/logo.webp` (recortada em círculo, com fundo transparente) e aparece no topo da página. Para trocar, substitua o arquivo mantendo o nome e o formato quadrado. No cabeçalho fixo aparece o nome "DIZZY IMPORTS" em texto.
+A logo fica em um SVG no `index.html` (classe `hero__logo`, desenhado no estilo do site) e aparece no topo da página. Para usar outra arte, troque esse bloco `<svg>` por uma `<img>`. No cabeçalho fixo aparece o nome "DIZZY IMPORTS" em texto.
 
 ## Rodar no computador
 
