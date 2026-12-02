@@ -118,7 +118,7 @@ window.DIZZY_PRODUTOS = [
     marca: "Maison Alhambra",
     nome: "Glacier Heaven",
     ml: 100,
-    preco: 200,
+    preco: 260,
     imagem: "assets/img/produtos/maison-alhambra-glacier-heaven.webp",
     caracteristicas: ["Fresco", "Verde", "Leve"],
     ocasiao: "Dia",
