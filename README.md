@@ -63,7 +63,7 @@ Dicas:
 
 ## Logo
 
-Coloque o arquivo em `assets/img/logo.png` (fundo transparente, de preferência). Ele aparece no cabeçalho e no topo da página, em qualquer proporção. Enquanto o arquivo não existir, o site mostra o nome "DIZZY IMPORTS" em texto, com o "D" dourado.
+A logo fica em `assets/img/logo.webp` (recortada em círculo, com fundo transparente) e aparece no topo da página. Para trocar, substitua o arquivo mantendo o nome e o formato quadrado. No cabeçalho fixo aparece o nome "DIZZY IMPORTS" em texto.
 
 ## Rodar no computador
 
